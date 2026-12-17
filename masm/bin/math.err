@@ -1,0 +1,12 @@
+c:\Users\Administrator\OneDrive\Desktop\COAL WORK\VGA Mandelbrot Fractal Renderer AI Studio\masm\bin\math.asm(80) : Error A2089: Cannot access label through segment registers: m_cr
+c:\Users\Administrator\OneDrive\Desktop\COAL WORK\VGA Mandelbrot Fractal Renderer AI Studio\masm\bin\math.asm(81) : Error A2089: Cannot access label through segment registers: m_ci
+c:\Users\Administrator\OneDrive\Desktop\COAL WORK\VGA Mandelbrot Fractal Renderer AI Studio\masm\bin\math.asm(82) : Error A2089: Cannot access label through segment registers: m_zr
+c:\Users\Administrator\OneDrive\Desktop\COAL WORK\VGA Mandelbrot Fractal Renderer AI Studio\masm\bin\math.asm(83) : Error A2089: Cannot access label through segment registers: m_zi
+c:\Users\Administrator\OneDrive\Desktop\COAL WORK\VGA Mandelbrot Fractal Renderer AI Studio\masm\bin\math.asm(87) : Error A2089: Cannot access label through segment registers: m_zr
+c:\Users\Administrator\OneDrive\Desktop\COAL WORK\VGA Mandelbrot Fractal Renderer AI Studio\masm\bin\math.asm(91) : Error A2089: Cannot access label through segment registers: m_zi
+c:\Users\Administrator\OneDrive\Desktop\COAL WORK\VGA Mandelbrot Fractal Renderer AI Studio\masm\bin\math.asm(100) : Error A2089: Cannot access label through segment registers: m_zr
+c:\Users\Administrator\OneDrive\Desktop\COAL WORK\VGA Mandelbrot Fractal Renderer AI Studio\masm\bin\math.asm(101) : Error A2089: Cannot access label through segment registers: m_zi
+c:\Users\Administrator\OneDrive\Desktop\COAL WORK\VGA Mandelbrot Fractal Renderer AI Studio\masm\bin\math.asm(105) : Error A2089: Cannot access label through segment registers: m_ci
+c:\Users\Administrator\OneDrive\Desktop\COAL WORK\VGA Mandelbrot Fractal Renderer AI Studio\masm\bin\math.asm(110) : Error A2089: Cannot access label through segment registers: m_cr
+c:\Users\Administrator\OneDrive\Desktop\COAL WORK\VGA Mandelbrot Fractal Renderer AI Studio\masm\bin\math.asm(111) : Error A2089: Cannot access label through segment registers: m_zr
+c:\Users\Administrator\OneDrive\Desktop\COAL WORK\VGA Mandelbrot Fractal Renderer AI Studio\masm\bin\math.asm(112) : Error A2089: Cannot access label through segment registers: m_zi

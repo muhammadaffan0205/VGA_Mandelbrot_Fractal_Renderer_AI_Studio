@@ -1,0 +1,6 @@
+{
+  "name": "VGA Mandelbrot Assembly Workbench",
+  "description": "Modular 16-bit x86 MASM Mandelbrot fractal renderer for DOSBox Mode 13h with interactive Q8.8 fixed-point simulator and register inspector.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
