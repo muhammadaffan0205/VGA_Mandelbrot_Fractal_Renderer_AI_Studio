@@ -51,3 +51,38 @@
 |                                                    |                 |
 |  [0DBh Block]   <--- [GetPaletteColor] <--- [|Z|^2 > 1024 ?]        |
 +----------------------------------------------------------------------+
+
+
+
+flowchart TD
+    A([START: main PROC]) --> B[DrawMenu: Options 0-7]
+    B --> C[/ReadChar: Key in AL/]
+    C --> D{DispatchChoice}
+
+    D -->|Key '0'| E([Clrscr & EXIT])
+    D -->|Keys '1'-'4'| F[Set Mode 1..4 & escTotal = 0]
+    D -->|Key '5'| G[ShowLiveTracer<br/>X=48, Y=8 • Iter 1..12]
+    D -->|Key '6'| H[ShowVisualMath<br/>Q8.8 • SAR 8 • 4 Formulas]
+    D -->|Key '7'| I[ShowPaletteBar<br/>Color Bars & Black]
+
+    F --> J[Outer Loop: curY 0..20]
+    J --> K[Inner Loop: curX 0..78]
+    K --> L[MapByMode: ScaleX / ScaleY -> cr, ci]
+    L --> M[CalcByMode: Z = Z^2 + C<br/>MAX_ITER = 48 • ESCAPE = 1024]
+    M --> N[GetPaletteColor<br/>MOD 14 + 1 / Black + inc escTotal]
+    N --> O[Draw 0DBh Block & inc curX]
+    O -->|Next Row| J
+    O -->|Done| P[Print Footer + escTotal & ReadChar]
+
+    P --> B
+    G --> Q[WaitMsg] --> B
+    H --> Q
+    I --> Q
+
+    style A fill:#00ff88,stroke:#0d1117,color:#0d1117,stroke-width:2px
+    style E fill:#ef4444,stroke:#0d1117,color:#ffffff,stroke-width:2px
+    style D fill:#f59e0b,stroke:#0d1117,color:#0d1117,stroke-width:2px
+    style F fill:#8b5cf6,stroke:#0d1117,color:#ffffff
+    style G fill:#06b6d4,stroke:#0d1117,color:#0d1117
+    style H fill:#f97316,stroke:#0d1117,color:#0d1117
+    style I fill:#3b82f6,stroke:#0d1117,color:#ffffff
