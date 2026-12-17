@@ -90,7 +90,8 @@ ASM Fractal Studio is a modular x86 Assembly project built for Computer Organiza
     </td>
     <td align="center" width="50%">
       <b>8. Live Color Palette Spectrum Bar</b><br/><br/>
-      <img src="screenshots/08-color-spectrum-bar.png" alt="Color Spectrum Bar" width="100%"/>
+      <img src="![Uploading Gemini_Generated_Image_23e1f21d9142bb15.jpeg…]()
+" alt="Color Spectrum Bar" width="100%"/>
       <br/><sub><code>(Iterations MOD 14) + 1</code> mapping & Black = Inside</sub>
     </td>
   </tr>
